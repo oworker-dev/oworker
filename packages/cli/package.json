@@ -1,0 +1,29 @@
+{
+  "name": "@oworker/cli",
+  "version": "0.1.0",
+  "description": "OWorker CLI package.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "oworker": "bin/oworker.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oworker-dev/oworker.git",
+    "directory": "packages/cli"
+  },
+  "keywords": [
+    "oworker",
+    "cli",
+    "agent",
+    "remote-delivery"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,17 @@
+endGoalRef: end-goal-oworker-cli
+items:
+  - id: establish-shared-project-context-1
+    name: 建立共享项目上下文
+    summary: 在进入正式执行前，先锚定项目概览、最终目标与 authored docs。
+    parentPlanId: null
+    versionRef: null
+  - id: translate-end-goal-into-plan-streams-1
+    name: 将最终目标拆解为计划流
+    summary: 把长期目标拆解为明确的执行流与任务结构。
+    parentPlanId: null
+    versionRef: null
+  - id: deliver-and-validate-first-slice-1
+    name: 交付并验证首个切片
+    summary: 交付首个具体切片，并验证框架状态保持一致。
+    parentPlanId: null
+    versionRef: null

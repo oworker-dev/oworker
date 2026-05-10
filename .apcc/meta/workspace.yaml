@@ -1,0 +1,12 @@
+workspaceSchemaVersion: 10
+apccVersion: 0.3.4
+workspaceName: oworker-cli
+docsRoot: docs
+workspaceRoot: .apcc
+bootstrapMode: init
+templateVersion: 2026-04-30.runtime-state-and-version-scoping-1
+projectKind: general
+docsMode: standard
+docsLanguage: zh-CN
+createdAt: 2026-05-10T08:23:20.054Z
+lastUpgradedAt: null

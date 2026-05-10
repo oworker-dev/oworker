@@ -1,0 +1,32 @@
+{
+  "name": "oworker",
+  "version": "0.1.0",
+  "description": "OWorker CLI main entrypoint.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "oworker": "bin/oworker.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oworker-dev/oworker.git"
+  },
+  "keywords": [
+    "oworker",
+    "cli",
+    "agent",
+    "remote-delivery"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "check": "node ./bin/oworker.js --version && node ./packages/cli/bin/oworker.js --version",
+    "pack:all": "npm pack --dry-run && npm pack --dry-run ./packages/cli"
+  }
+}

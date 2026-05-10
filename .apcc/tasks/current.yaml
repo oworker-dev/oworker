@@ -1,0 +1,50 @@
+items:
+  - id: task-project-context
+    name: 建立共享项目上下文
+    summary: 为工作区建立初始共享现实锚点。
+    status: pending
+    planRef: establish-shared-project-context-1
+    parentTaskId: null
+    countedForProgress: false
+  - id: task-project-context-1
+    name: 确认项目范围与约束
+    summary: 记录当前轮次的直接范围、边界与明确不做什么。
+    status: pending
+    planRef: establish-shared-project-context-1
+    parentTaskId: task-project-context
+    countedForProgress: true
+  - id: task-breakdown
+    name: 将最终目标拆解为计划流
+    summary: 把长期目标拆解为可执行的计划与任务。
+    status: pending
+    planRef: translate-end-goal-into-plan-streams-1
+    parentTaskId: null
+    countedForProgress: false
+  - id: task-breakdown-1
+    name: 细化计划树与当前变更
+    summary: 细化当前计划树，让下一个实现切片明确可执行。
+    status: pending
+    planRef: translate-end-goal-into-plan-streams-1
+    parentTaskId: task-breakdown
+    countedForProgress: true
+  - id: task-delivery
+    name: 交付并验证首个切片
+    summary: 实现首个有意义的切片，并验证围绕它的工作区状态。
+    status: pending
+    planRef: deliver-and-validate-first-slice-1
+    parentTaskId: null
+    countedForProgress: false
+  - id: task-delivery-1
+    name: 实现并验证首个具体切片
+    summary: 交付首个具体切片，并验证期望中的框架行为。
+    status: pending
+    planRef: deliver-and-validate-first-slice-1
+    parentTaskId: task-delivery
+    countedForProgress: true
+  - id: npm-pypi-cli-2
+    name: 抢占 npm 与 PyPI CLI 包名
+    summary: 创建最小 OWorker CLI 项目，构建 npm oworker、@oworker/cli 与 PyPI oworker、oworker-cli 的占位发布包，并完成发布验证。
+    status: in_progress
+    planRef: deliver-and-validate-first-slice-1
+    parentTaskId: task-delivery
+    countedForProgress: true

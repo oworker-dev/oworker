@@ -1,0 +1,3 @@
+name: OWorker CLI
+summary: OWorker CLI 是 OWorker 远程交付网络的命令行入口，用于抢占并承载 oworker 主命令、包名与后续 Agent 可读交付工具链。
+docPath: shared/概览.md

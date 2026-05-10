@@ -1,0 +1,13 @@
+goalId: end-goal-oworker-cli
+name: 发布 OWorker CLI 主入口
+summary: 在 npm 与 PyPI 等开源生态中建立 oworker 主入口，并逐步承载 OWorker CLI、Agent 交付标准和远程交付网络工具链。
+docPath: shared/目标.md
+successCriteria:
+  - OWorker CLI 以结构化项目状态公开稳定的项目概览、最终目标、计划、任务、决策与版本记录
+  - OWorker CLI 让共享文档、结构化工作区状态与本地文档站视图对人类开发者和开发代理保持一致
+  - OWorker CLI 支持从项目理解、规划、实现、验证到版本记录的可重复工作循环
+nonGoals:
+  - 公开托管文档平台
+  - 完整 SaaS 控制面
+  - 多代理编排平台
+  - 云端同步
